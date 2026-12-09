@@ -1,0 +1,50 @@
+{
+  "type": "FeatureCollection",
+  "note": "DEMO BOUNDARY DATA - NOT OFFICIAL BBMP WARD BOUNDARIES. Four illustrative rectangular zones around central Bengaluru for hackathon demonstration only. Replace with official GeoJSON as described in README.md.",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": { "ward": "Demo Ward 101", "constituency": "Bengaluru Central (Demo)", "source": "demo" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [77.5700, 12.9716], [77.5946, 12.9716], [77.5946, 12.9900],
+          [77.5700, 12.9900], [77.5700, 12.9716]
+        ]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "ward": "Demo Ward 102", "constituency": "Bengaluru Central (Demo)", "source": "demo" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [77.5946, 12.9716], [77.6190, 12.9716], [77.6190, 12.9900],
+          [77.5946, 12.9900], [77.5946, 12.9716]
+        ]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "ward": "Demo Ward 103", "constituency": "Bengaluru South (Demo)", "source": "demo" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [77.5700, 12.9500], [77.5946, 12.9500], [77.5946, 12.9716],
+          [77.5700, 12.9716], [77.5700, 12.9500]
+        ]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "ward": "Demo Ward 104", "constituency": "Bengaluru South (Demo)", "source": "demo" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [77.5946, 12.9500], [77.6190, 12.9500], [77.6190, 12.9716],
+          [77.5946, 12.9716], [77.5946, 12.9500]
+        ]]
+      }
+    }
+  ]
+}

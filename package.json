@@ -1,0 +1,16 @@
+{
+  "name": "civicai",
+  "private": true,
+  "description": "CivicAI monorepo convenience scripts. Run backend and frontend separately (see README) or use these from the root.",
+  "scripts": {
+    "install:all": "npm install --prefix server && npm install --prefix client",
+    "seed": "npm run seed --prefix server",
+    "dev:server": "npm run dev --prefix server",
+    "dev:client": "npm run dev --prefix client"
+  },
+  "dependencies": {
+    "express-mongo-sanitize": "^2.2.0",
+    "express-rate-limit": "^8.7.4",
+    "helmet": "^8.3.0"
+  }
+}
