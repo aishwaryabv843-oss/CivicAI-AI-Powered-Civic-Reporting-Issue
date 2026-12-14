@@ -92,6 +92,10 @@ credentials configured.
   Socket.IO notifications and status updates.
 >>>>>>> c70974022c030f2d96b86c696c61f2efe7fa5b30
 
+## Contributors
+
+- [Anil-Kumar19](https://github.com/Anil-Kumar19)
+
 ## 2. Architecture
 
 ```
