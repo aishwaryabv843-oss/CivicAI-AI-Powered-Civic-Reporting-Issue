@@ -12,24 +12,30 @@ function priorityIcon(priority) {
   return L.divIcon({
     className: '',
     html: `<div style="
-      width:16px;height:16px;border-radius:50%;
-      background:${color};border:2px solid white;
-      box-shadow:0 0 0 1px rgba(0,0,0,0.15);
-    "></div>`,
-    iconSize: [16, 16],
-    iconAnchor: [8, 8],
+      position:relative;width:28px;height:28px;border-radius:50% 50% 50% 0;
+      background:${color};border:3px solid white;
+      box-shadow:0 3px 8px rgba(0,0,0,.35);
+      transform:rotate(-45deg);
+    "><span style="
+      position:absolute;width:8px;height:8px;border-radius:50%;
+      background:white;left:7px;top:7px;
+    "></span></div>`,
+    iconSize: [28, 28],
+    iconAnchor: [14, 28],
   });
 }
 
 function FitBounds({ points }) {
   const map = useMap();
+  const pointsKey = points.map((p) => `${p.lat},${p.lng}`).join('|');
   useEffect(() => {
+    map.invalidateSize();
     if (points.length > 1) {
       map.fitBounds(points.map((p) => [p.lat, p.lng]), { padding: [40, 40] });
     } else if (points.length === 1) {
       map.setView([points[0].lat, points[0].lng], 15);
     }
-  }, [points.length]);
+  }, [map, pointsKey, points.length]);
   return null;
 }
 

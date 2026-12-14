@@ -150,7 +150,22 @@ export default function ComplaintDetailPage() {
       <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
         <div className="md:col-span-2 space-y-6">
           <Card className="overflow-hidden">
-            <img src={complaint.image} alt={complaint.category} className="w-full h-72 object-cover" />
+            <img
+              src={complaint.image}
+              alt={complaint.category}
+              className="w-full h-72 object-cover"
+              onError={(event) => {
+                event.currentTarget.onerror = null;
+                const category = complaint.category.toLowerCase();
+                const fallback =
+                  category.includes('pothole') || category.includes('road damage') ? 'pothole'
+                    : category.includes('garbage') || category.includes('dump') ? 'garbage'
+                      : category.includes('water') || category.includes('leak') ? 'leak'
+                        : category.includes('streetlight') || category.includes('street light') ? 'streetlight'
+                          : 'garbage';
+                event.currentTarget.src = `/uploads/demo-${fallback}.svg`;
+              }}
+            />
             <div className="p-5 space-y-4">
               <div>
                 <p className="text-xs uppercase tracking-wide text-ink-500 mb-1">Description</p>

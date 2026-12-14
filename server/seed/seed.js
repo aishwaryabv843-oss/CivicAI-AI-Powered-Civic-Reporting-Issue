@@ -166,7 +166,7 @@ async function run() {
       boundarySource: 'demo',
       address: 'Example Road, Demo Ward 101, Bengaluru',
       reportedBy: citizen1._id,
-      image: '/uploads/demo-pothole.jpg',
+      image: '/uploads/demo-pothole.svg',
     },
     {
       title: 'Garbage Dump reported',
@@ -186,7 +186,7 @@ async function run() {
       boundarySource: 'demo',
       address: 'Market Street, Demo Ward 102, Bengaluru',
       reportedBy: citizen2._id,
-      image: '/uploads/demo-garbage.jpg',
+      image: '/uploads/demo-garbage.svg',
     },
     {
       title: 'Water Leakage reported',
@@ -206,8 +206,8 @@ async function run() {
       boundarySource: 'demo',
       address: 'Lake View Road, Demo Ward 103, Bengaluru',
       reportedBy: citizen1._id,
-      image: '/uploads/demo-leak.jpg',
-      resolutionImage: '/uploads/demo-leak-resolved.jpg',
+      image: '/uploads/demo-leak.svg',
+      resolutionImage: '/uploads/demo-leak.svg',
       resolutionNote: 'Pipe replaced and leak sealed by demo water department team.',
       resolvedAt: new Date(),
     },
@@ -229,7 +229,7 @@ async function run() {
       boundarySource: 'demo',
       address: 'Park Avenue, Demo Ward 104, Bengaluru',
       reportedBy: citizen2._id,
-      image: '/uploads/demo-streetlight.jpg',
+      image: '/uploads/demo-streetlight.svg',
     },
   ];
 
